@@ -11,7 +11,15 @@
       "name": "vk",
       "request": {
         "method": "GET",
-        "header": []
+        "header": [],
+        "url": {
+          "raw": "https://vk.com",
+          "protocol": "https",
+          "host": [
+            "vk",
+            "com"
+          ]
+        }
       },
       "response": []
     },
@@ -19,23 +27,97 @@
       "name": "geoip",
       "request": {
         "method": "GET",
-        "header": []
+        "header": [],
+        "url": {
+          "raw": "https://json.geoiplookup.io/",
+          "protocol": "https",
+          "host": [
+            "json",
+            "geoiplookup",
+            "io"
+          ],
+          "path": [
+            ""
+          ]
+        }
       },
       "response": []
     },
     {
       "name": "register",
       "request": {
-        "method": "GET",
-        "header": []
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3E5avSGvCrj4h74e945ByyxCJS7",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "eve.holt@reqres.in",
+              "type": "text",
+              "uuid": "189b7b35-33df-4d88-b7a1-1524dce9ff2a"
+            },
+            {
+              "key": "password",
+              "value": "any",
+              "type": "text",
+              "uuid": "13f0950a-16b4-4079-b027-3cc806ee5b61"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://reqres.in/api/register",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "register"
+          ]
+        }
       },
       "response": []
     },
     {
       "name": "login",
       "request": {
-        "method": "GET",
-        "header": []
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3E5avSGvCrj4h74e945ByyxCJS7",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"eve.holt@reqres.in\",\"password\":\"any\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/login",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "login"
+          ]
+        }
       },
       "response": []
     }
