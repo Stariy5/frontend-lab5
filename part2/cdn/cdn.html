@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vue CDN Clicker</title>
+</head>
+<body>
+  <div id="app">
+    <button @click="count++">Клик</button>
+    <p>Счётчик: {{ count }}</p>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script>
+    const { createApp, ref } = Vue;
+    createApp({
+      setup() {
+        const count = ref(0);
+        return { count };
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>
